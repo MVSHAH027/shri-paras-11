@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>શ્રી પાર્શ્વનાથ દર્શન · જ્ઞાન, ક્વિઝ અને રમતો</title>
+  <meta name="description" content="Shwetambar Jain spiritual learning app for Paush Dashami Katha and 10 Bhavas of Bhagwan Parshvanath — Gujarati default, Hindi, and English. Video links, randomized quizzes, kids game, and elders game." />
+  <meta name="theme-color" content="#27225f" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Noto+Sans+Gujarati:wght@400;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="brand-btn" id="brand-home" type="button" aria-label="Home">
+        <span class="brand-logo" aria-hidden="true">🪷</span>
+        <span class="brand-text">
+          <span class="brand-title" id="brand-title">પાર્શ્વનાથ દર્શન</span>
+          <span class="brand-sub" id="brand-sub">શ્વેતાંબર પરંપરા · કથા, ક્વિઝ, રમતો</span>
+        </span>
+      </button>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <button class="desk-nav-btn active" type="button" data-nav="home"><span aria-hidden="true">🎬</span> <span class="nav-label">વિડિયો</span></button>
+        <button class="desk-nav-btn" type="button" data-nav="quiz"><span aria-hidden="true">📝</span> <span class="nav-label">ક્વિઝ</span></button>
+        <button class="desk-nav-btn" type="button" data-nav="kids"><span aria-hidden="true">🌟</span> <span class="nav-label">બાળ રમત</span></button>
+        <button class="desk-nav-btn" type="button" data-nav="elders"><span aria-hidden="true">🪷</span> <span class="nav-label">વડીલ રમત</span></button>
+      </nav>
+
+      <div class="header-controls">
+        <div class="font-controls" role="group" aria-label="Font size">
+          <button class="font-btn" id="font-dec" type="button" aria-label="Decrease font size" title="Decrease font size">A−</button>
+          <button class="font-btn" id="font-inc" type="button" aria-label="Increase font size" title="Increase font size">A+</button>
+        </div>
+        <div class="lang-switcher" role="group" aria-label="Language">
+          <button class="lang-btn active" type="button" data-lang="gu" aria-pressed="true">ગુજ</button>
+          <button class="lang-btn" type="button" data-lang="hi" aria-pressed="false">हिन्दी</button>
+          <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="icon-btn" id="sound-toggle" type="button" aria-label="Mute sound">🔊</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <section id="view-home"></section>
+    <section id="view-quiz" hidden></section>
+    <section id="view-kids" hidden></section>
+    <section id="view-elders" hidden></section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-credit">Manish V Shah, Vadodara, <a class="footer-phone" href="tel:+919429926447">94299 26447</a></p>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="Mobile Navigation">
+    <button class="mob-nav-btn active" type="button" data-nav="home"><span class="nav-emoji" aria-hidden="true">🎬</span><span class="nav-label">વિડિયો</span></button>
+    <button class="mob-nav-btn" type="button" data-nav="quiz"><span class="nav-emoji" aria-hidden="true">📝</span><span class="nav-label">ક્વિઝ</span></button>
+    <button class="mob-nav-btn" type="button" data-nav="kids"><span class="nav-emoji" aria-hidden="true">🌟</span><span class="nav-label">બાળ રમત</span></button>
+    <button class="mob-nav-btn" type="button" data-nav="elders"><span class="nav-emoji" aria-hidden="true">🪷</span><span class="nav-label">વડીલ રમત</span></button>
+  </nav>
+
+  <script src="js/audio.js"></script>
+  <script src="js/ui-data.js"></script>
+  <script src="js/quiz1-data.js"></script>
+  <script src="js/quiz2-data.js"></script>
+  <script src="js/games.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
